@@ -1,6 +1,4 @@
-Welcome to the 2024_Crescendo_Preseason wiki!
-
-2024 Improvement Proposals
+**2024 Improvement Proposals**
 
 1. Convert Swerve Drive to YAGSL
 2. Setup Simulation
