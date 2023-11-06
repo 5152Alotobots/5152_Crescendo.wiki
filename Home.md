@@ -1,4 +1,4 @@
-**2024 Improvement Proposals**
+# 2024 Improvement Proposals
 
 1. Convert Swerve Drive to YAGSL
 2. Setup Simulation
@@ -9,6 +9,7 @@
 Details:
 
 1. Convert Swerve Drive to YAGSL
+
   https://github.com/BroncBotz3481
   - Library and Example
   
