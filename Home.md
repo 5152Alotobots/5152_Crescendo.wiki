@@ -1,7 +1,7 @@
 # Table of Contents
 
-## 1. [Programming Introduction](https://github.com/5152Alotobots/2024_Crescendo_Preseason/wiki/1-Programming-Introduction)
-## 2. Project Management Process
+## [1. Programming Introduction](https://github.com/5152Alotobots/2024_Crescendo_Preseason/wiki/1-Programming-Introduction)
+## [2. Project Management Process](https://github.com/5152Alotobots/2024_Crescendo_Preseason/wiki/2.-Project-Management-Process)
 ## 3. Software Issue Tracking Process
 ## 4. Software Branching Process
 ## 5. Software Development and Validation Process
