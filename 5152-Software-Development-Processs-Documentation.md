@@ -1,4 +1,4 @@
-# 5152 Software Process Documentation
+# 5152 Software Development Process Documentation
 
 Table of Contents
 
